@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmwebsites.github.io/bivar_test/sitemap.xml
