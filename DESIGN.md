@@ -4,6 +4,9 @@
 - Type: Bitter (a slab made for reading). Factual headline.
 - Subjects are the kinds of books seen in their posts and in Time Out; confirm the list with the owner.
 
+## v2 (22 Dec 2026)
+The shelf is as wide as the screen, with thin blank books between the labelled ones. "History" and "Travel" were a guess and are gone. The discount room is a full-bleed photo; the reading club sits on the red tablecloth. Signature motion: the books are put on the shelf one by one, once.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
